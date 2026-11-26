@@ -1,0 +1,24 @@
+
+<resources>
+    <string name="app_name">Jeu de devinette</string>
+    <string name="difficulty_easy">Facile</string>
+    <string name="difficulty_medium">Moyen</string>
+    <string name="difficulty_hard">Difficile</string>
+    <string name="instruction">Devinez le nombre entre %1$d et %2$d.</string>
+    <string name="attempts_left">Tentatives restantes : %1$d</string>
+    <string name="possible_range">Il se trouve entre %1$d et %2$d.</string>
+    <string name="input_label">Votre proposition</string>
+    <string name="guess">Deviner</string>
+    <string name="hint_too_low">Trop petit</string>
+    <string name="hint_too_high">Trop grand</string>
+    <string name="hint_correct">Correct !</string>
+    <string name="won">Vous avez gagné ! Le nombre était %1$d.</string>
+    <string name="lost">Vous avez perdu. Le nombre était %1$d.</string>
+    <string name="replay">Rejouer</string>
+    <string name="history_title">Vos propositions</string>
+    <string name="history_line">%1$d : %2$s</string>
+    <string name="error_empty">Veuillez saisir un nombre.</string>
+    <string name="error_not_a_number">Ce n\'est pas un nombre entier.</string>
+    <string name="error_out_of_range">Choisissez un nombre entre %1$d et %2$d.</string>
+    <string name="error_already_tried">Vous avez déjà essayé ce nombre.</string>
+</resources>
